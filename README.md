@@ -1,5 +1,7 @@
 # ¿De verdad necesitas un agente?
 
+> **English:** Do you really need an agent? The same task solved three ways with Strands Agents (deterministic pipeline, single tool-using agent, orchestrator with specialist agents) and measured over 72 runs. The single agent was the only design to solve every case; the orchestrator doubled latency without improving accuracy.
+
 Reto final del módulo de agentes del curso de Procesamiento de Lenguaje Natural (NLP) de la Maestría en Ciencia de Datos (UPB). La pregunta de investigación es:
 
 > Para una tarea concreta, ¿qué gana y qué pierde un sistema cuando dejas que un LLM decida el flujo, en lugar de decidirlo tú en el código?
